@@ -1,0 +1,1 @@
+Project for GEOL 5590. Creates a graph traversal using line tracings of foliation from outcrops. Creates short segments along traversal to approximate predominant foliation direction. Adjusts the directions based on strike of measurements. Plots positions spatially.
