@@ -1,0 +1,17 @@
+function add_compass_ring(R)
+    % Draws a compass ring of radius R on the z = 0 plane
+    hold on
+    t = linspace(0, 2*pi, 13);
+    plot3(R*sin(t), R*cos(t), zeros(size(t)), 'k-', 'LineWidth', 0.5);
+
+    for i = 0:30:330
+        a = i*pi/180; % to degrees
+        % Tick mark
+        plot3([R 1.05*R]*sin(a), [R 1.05*R]*cos(a), [0 0], 'k-');
+        
+        lbl = sprintf('%d°', i);
+        
+        text(1.15*R*sin(a), 1.15*R*cos(a), 0, lbl, ...
+            'HorizontalAlignment', 'center', 'FontSize', 9);
+    end
+end
